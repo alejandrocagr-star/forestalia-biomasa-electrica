@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forestalia | Compliance Biomasa Eléctrica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="cabecera">
+        <img src="logo.png" alt="Forestalia" class="logo">
+        <span>FORMACIÓN COMPLIANCE 2026</span>
+    </header>
+
+    <main class="contenedor">
+
+        <section id="inicio" class="pantalla activa">
+            <div class="etiqueta">RETO COMPLIANCE</div>
+
+            <h1>Biomasa Eléctrica</h1>
+            <h2>¿Estás preparado para el reto?</h2>
+
+            <p class="introduccion">
+                Pon a prueba tus conocimientos de Compliance
+                mediante situaciones relacionadas con la generación
+                eléctrica, el suministro de biomasa, la seguridad
+                industrial y la operación de central.
+                Analiza cada situación y toma la decisión más adecuada.
+            </p>
+
+            <div class="datos">
+                <div>
+                    <strong>8</strong>
+                    <span>Casos prácticos</span>
+                </div>
+                <div>
+                    <strong>4</strong>
+                    <span>Opciones por caso</span>
+                </div>
+                <div>
+                    <strong>800</strong>
+                    <span>Puntos máximos</span>
+                </div>
+            </div>
+
+            <button class="principal" onclick="comenzar()">
+                COMENZAR RETO
+            </button>
+        </section>
+
+        <section id="juego" class="pantalla">
+
+            <div class="marcador">
+                <span id="contador"></span>
+                <span id="puntos">0 puntos</span>
+            </div>
+
+            <div class="barra">
+                <div id="progreso"></div>
+            </div>
+
+            <div id="tema" class="etiqueta"></div>
+
+            <h2 id="pregunta"></h2>
+
+            <div id="opciones"></div>
+
+            <div id="resolucion" class="resolucion" hidden>
+
+                <h2 id="resultado"></h2>
+
+                <div id="explicaciones"></div>
+
+                <button id="siguiente" class="principal"
+                    onclick="avanzar()">
+                    SIGUIENTE CASO
+                </button>
+
+            </div>
+
+        </section>
+
+        <section id="final" class="pantalla">
+
+            <div class="etiqueta">RETO COMPLETADO</div>
+
+            <h1>¡Enhorabuena!</h1>
+
+            <h2>Has finalizado el reto Compliance</h2>
+
+            <div id="notaFinal" class="nota-final"></div>
+
+            <p id="aciertosFinal"></p>
+
+            <p id="mensajeFinal"></p>
+
+            <button class="principal" onclick="comenzar()">
+                VOLVER A JUGAR
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Grupo Forestalia · Compliance · Biomasa Eléctrica
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
